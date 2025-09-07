@@ -10,4 +10,9 @@ export class DogService {
     public introducte(): string{
         return "My name is BOBIK "
     }
+
+    public modifyDetail(): string{
+        return "Successfully modified "
+    }
+
 }
